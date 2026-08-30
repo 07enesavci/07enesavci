@@ -1,7 +1,7 @@
 <h1 align="center">Muhammet Enes Avcı</h1>
 <p align="center">
   <b>Web Application Security · Autonomous Swarm UAV Systems</b><br/>
-  Siber güvenlik odaklı geliştirici · Bug bounty · CTF (pwn / reverse)
+  Siber güvenlik odaklı geliştirici · Bug bounty · CTF
 </p>
 
 <p align="center">
