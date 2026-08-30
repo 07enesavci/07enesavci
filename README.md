@@ -43,8 +43,8 @@ Web uygulama güvenliği ve otonom sürü İHA (swarm UAV) sistemleri üzerine �
 | Proje | Açıklama |
 |-------|----------|
 | 🛰️ [**SpoofRadar**](https://github.com/07enesavci/spoofradar) | Canlı ADS-B/AIS trafiğinde spoofing, anomali ve GPS-jamming tespiti. [Canlı demo](https://spoofradar.streamlit.app) |
-| 🛡️ [**PhishGuard**](https://github.com/07enesavci/phishguard) | Phishing URL tespiti — CLI, REST API ve tarayıcı eklentisi, ML skorlama |
-| 📰 [**DoğruMu**](https://github.com/07enesavci/dogrumu) | Türkçe haber güvenilirlik skorlayıcı, katmanlı dedektörler + ML |
+| 🛡️ [**PhishGuard**](https://github.com/07enesavci/phishguard) | Phishing URL tespiti — CLI, REST API ve tarayıcı eklentisi, ML skorlama. [Canlı demo](https://phishguard.streamlit.app) |
+| 📰 [**DoğruMu**](https://github.com/07enesavci/dogrumu) | Türkçe haber güvenilirlik skorlayıcı, katmanlı dedektörler + ML. [Canlı demo](https://dogrumu.streamlit.app) |
 | 🔌 [**Local RAG Assistant**](https://github.com/07enesavci/foundry-local-rag-assistant) | %100 offline RAG chatbot, Microsoft Foundry Local |
 | 🔍 [**Log Analyzer**](https://github.com/07enesavci/log-analyzer) | Kural tabanlı log analiz + gerçek zamanlı uyarı, Go + Docker |
 
