@@ -19,7 +19,7 @@ Web uygulama güvenliği ve otonom sürü İHA (swarm UAV) sistemleri üzerine �
 - 🛡️ **Web app security** — güvenlik açığı tespiti, saldırı yüzeyi analizi
 - 🚁 **Otonom sürü İHA / SİHA sistemleri** — swarm autonomy, sinyal güvenliği
 - 🐛 **Bug bounty** — gerçek dünya zafiyet araştırması
-- 🚩 **CTF** — binary exploitation, reverse engineering
+- 🚩 **CTF** — web, forensics, pwn, cryptology
 - 🧰 **Cybersecurity tooling** — açık kaynak savunma araçları geliştirme
 - ✍️ **Blog:** [cyen07](https://07enesavci.github.io) — siber güvenlik &amp; İHA sistemleri
 
