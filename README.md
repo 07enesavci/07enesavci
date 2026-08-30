@@ -1,7 +1,7 @@
-<h1 align="center">Enes Savcı</h1>
+<h1 align="center">Muhammet Enes Avcı</h1>
 <p align="center">
-  <b>Application Security &amp; Threat Detection</b><br/>
-  Siber güvenlik odaklı geliştirici · CTF (pwn / reverse) · Python &amp; Go
+  <b>Web Application Security · Autonomous Swarm UAV Systems</b><br/>
+  Siber güvenlik odaklı geliştirici · Bug bounty · CTF (pwn / reverse)
 </p>
 
 <p align="center">
@@ -14,19 +14,23 @@
 
 ### 👋 Hakkımda
 
-Uygulama güvenliği, tehdit tespiti ve saldırı yüzeyi analizi üzerine çalışıyorum. Boş zamanımda CTF yarışmalarına (pwn / reverse engineering) katılıyorum ve savunma odaklı araçlar geliştiriyorum.
+Web uygulama güvenliği ve otonom sürü İHA (swarm UAV) sistemleri üzerine çalışıyorum. Güvenlik açıklarını avlıyor (bug bounty), CTF yarışmalarına katılıyor ve savunma odaklı siber güvenlik araçları geliştiriyorum.
 
-- 🛰️ **Odak:** tehdit tespiti, ADS-B/AIS sinyal güvenliği, phishing analizi
-- 🧪 **CTF:** binary exploitation, reverse engineering
-- 🌐 **Blog:** siber güvenlik &amp; İHA/SİHA sistemleri → [cyen07](https://07enesavci.github.io)
+- 🛡️ **Web app security** — güvenlik açığı tespiti, saldırı yüzeyi analizi
+- 🚁 **Otonom sürü İHA / SİHA sistemleri** — swarm autonomy, sinyal güvenliği
+- 🐛 **Bug bounty** — gerçek dünya zafiyet araştırması
+- 🚩 **CTF** — binary exploitation, reverse engineering
+- 🧰 **Cybersecurity tooling** — açık kaynak savunma araçları geliştirme
+- ✍️ **Blog:** [cyen07](https://07enesavci.github.io) — siber güvenlik &amp; İHA sistemleri
 
 ---
 
 ### 🛠️ Teknolojiler
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
