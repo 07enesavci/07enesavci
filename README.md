@@ -43,10 +43,13 @@ Web uygulama güvenliği ve otonom sürü İHA (swarm UAV) sistemleri üzerine �
 | Proje | Açıklama |
 |-------|----------|
 | 🛰️ [**SpoofRadar**](https://github.com/07enesavci/spoofradar) | Canlı ADS-B/AIS trafiğinde spoofing, anomali ve GPS-jamming tespiti. [Canlı demo](https://spoofradar.streamlit.app) |
+| 🛩️ [**Flight Log Analyzer**](https://github.com/07enesavci/flight-log-analyzer) | İHA uçuş logu (ArduPilot/PX4) otomatik Türkçe teşhis, ML anomali tespiti, yerel LLM. [Sürüm v1.0.0](https://github.com/07enesavci/flight-log-analyzer/releases) |
+| 🧠 [**Threat Intel Aggregator**](https://github.com/07enesavci/threat-intel-aggregator) | Çok kaynaklı IOC zenginleştirme ve risk skorlama — CLI, REST API ve web paneli |
 | 🛡️ [**PhishGuard**](https://github.com/07enesavci/phishguard) | Phishing URL tespiti — CLI, REST API ve tarayıcı eklentisi, ML skorlama. [Canlı demo](https://phishguard.streamlit.app) |
-| 📰 [**DoğruMu**](https://github.com/07enesavci/dogrumu) | Türkçe haber güvenilirlik skorlayıcı, katmanlı dedektörler + ML. [Canlı demo](https://dogrumu.streamlit.app) |
-| 🔌 [**Local RAG Assistant**](https://github.com/07enesavci/foundry-local-rag-assistant) | %100 offline RAG chatbot, Microsoft Foundry Local |
-| 🔍 [**Log Analyzer**](https://github.com/07enesavci/log-analyzer) | Kural tabanlı log analiz + gerçek zamanlı uyarı, Go + Docker |
+| 📡 [**Spectrum Analyzer (ESP32)**](https://github.com/07enesavci/spectrum-analyzer-esp32) | ESP32 + 4× nRF24L01+ ile 2.4GHz spektrum tarama, canlı grafik ve kanal önerisi |
+| 📶 [**WiFi IDS (ESP32)**](https://github.com/07enesavci/wifi-ids-esp32) | Pasif WiFi saldırı dedektörü — deauth seli ve rogue AP / evil-twin tespiti |
+
+<sub>Diğer projeler → [tüm depolar](https://github.com/07enesavci?tab=repositories): dogrumu, log-analyzer, tor-web-scraper, go-web-scraper, bus-ticket-system, news-site-nextjs, foundry-local-rag-assistant, obs-otomasyon.</sub>
 
 ---
 
